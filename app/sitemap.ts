@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
+import { siteIdentity } from '@/lib/site-identity'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [{ url: 'https://greenimpactnow.com/', lastModified: new Date(), changeFrequency: 'monthly', priority: 1 }]
+  return [{ url: siteIdentity.url, priority: 1 }]
 }

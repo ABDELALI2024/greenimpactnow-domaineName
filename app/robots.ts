@@ -1,9 +1,10 @@
 import type { MetadataRoute } from 'next'
+import { siteIdentity } from '@/lib/site-identity'
 
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: { userAgent: '*', allow: '/' },
-    sitemap: 'https://greenimpactnow.com/sitemap.xml',
-    host: 'https://greenimpactnow.com',
+    sitemap: new URL('sitemap.xml', siteIdentity.url).toString(),
+    host: new URL(siteIdentity.url).origin,
   }
 }
