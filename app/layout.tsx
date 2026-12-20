@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteIdentity.url),
   title: siteIdentity.title,
   description: siteIdentity.description,
+  keywords: siteIdentity.discoveryTopics,
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',

@@ -11,6 +11,15 @@ export const siteIdentity = {
   domainOnlyDisclaimer:
     'The offer is for the domain name only. No operating business, product, customer base, environmental certification, technology, or additional assets are included unless explicitly agreed upon.',
   industry: 'Sustainability, climate technology, and environmental innovation',
+  discoveryTopics: [
+    'GreenImpactNow.com domain acquisition',
+    'sustainability domain name for sale',
+    'ClimateTech brand naming',
+    'GreenTech domain name',
+    'renewable energy brand domain',
+    'clean technology naming',
+    'environmental innovation brand',
+  ],
   potentialApplications: [
     'ClimateTech and climate innovation',
     'GreenTech and environmental technology',

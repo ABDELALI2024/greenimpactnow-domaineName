@@ -18,6 +18,7 @@ const structuredData = {
       url: siteIdentity.url,
       name: siteIdentity.title,
       description: siteIdentity.description,
+      keywords: siteIdentity.discoveryTopics.join(', '),
       isPartOf: { '@id': `${siteIdentity.url}#website` },
       about: { '@id': `${siteIdentity.url}#domain` },
       inLanguage: 'en',
