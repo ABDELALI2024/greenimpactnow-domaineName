@@ -9,26 +9,41 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteIdentity.url),
-  title: siteIdentity.title,
+  title: { default: siteIdentity.title, template: `%s | ${siteIdentity.name}` },
   description: siteIdentity.description,
-  keywords: siteIdentity.discoveryTopics,
-  alternates: { canonical: '/' },
+  applicationName: siteIdentity.name,
+  authors: [{ name: siteIdentity.name, url: siteIdentity.url }],
+  creator: siteIdentity.name,
+  publisher: siteIdentity.name,
+  category: 'Domain name acquisition',
+  keywords: [...siteIdentity.discoveryTopics],
   openGraph: {
     type: 'website',
     url: siteIdentity.url,
     title: siteIdentity.title,
     description: siteIdentity.description,
     siteName: siteIdentity.name,
-    locale: 'en_US',
-    images: [{ url: '/greenimpact-hero.png', width: 1536, height: 1024, alt: 'Wind turbines on a green coastal landscape at dawn' }],
+    locale: siteIdentity.locale,
+    images: [
+      {
+        url: '/greenimpact-hero.jpg',
+        width: 1536,
+        height: 1024,
+        alt: 'Wind turbines on a green coastal landscape at dawn',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
     title: siteIdentity.title,
     description: siteIdentity.description,
-    images: ['/greenimpact-hero.png'],
+    images: ['/greenimpact-hero.jpg'],
   },
-  robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1, 'max-video-preview': -1 },
+  },
 }
 
 export const viewport: Viewport = {

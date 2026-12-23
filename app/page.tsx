@@ -1,45 +1,24 @@
+import type { Metadata } from 'next'
+import { preload } from 'react-dom'
 import { DomainLanding } from '@/components/domain-landing'
+import { JsonLd } from '@/components/json-ld'
+import { createPageMetadata } from '@/lib/seo'
 import { siteIdentity } from '@/lib/site-identity'
+import { homeGraph } from '@/lib/structured-data'
 
-const structuredData = {
-  '@context': 'https://schema.org',
-  '@graph': [
-    {
-      '@type': 'WebSite',
-      '@id': `${siteIdentity.url}#website`,
-      url: siteIdentity.url,
-      name: siteIdentity.name,
-      description: siteIdentity.description,
-      inLanguage: 'en',
-    },
-    {
-      '@type': 'WebPage',
-      '@id': `${siteIdentity.url}#webpage`,
-      url: siteIdentity.url,
-      name: siteIdentity.title,
-      description: siteIdentity.description,
-      keywords: siteIdentity.discoveryTopics.join(', '),
-      isPartOf: { '@id': `${siteIdentity.url}#website` },
-      about: { '@id': `${siteIdentity.url}#domain` },
-      inLanguage: 'en',
-    },
-    {
-      '@type': 'Thing',
-      '@id': `${siteIdentity.url}#domain`,
-      name: siteIdentity.name,
-      identifier: siteIdentity.domain,
-      description: `${siteIdentity.entityDescription} ${siteIdentity.domainOnlyDisclaimer}`,
-    },
-  ],
-}
+export const metadata: Metadata = createPageMetadata({
+  title: siteIdentity.title,
+  description: siteIdentity.description,
+  path: '/',
+  keywords: siteIdentity.discoveryTopics,
+})
 
 export default function Home() {
+  preload('/greenimpact-hero.webp', { as: 'image', fetchPriority: 'high' })
+
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
-      />
+      <JsonLd data={homeGraph()} />
       <DomainLanding />
     </>
   )
