@@ -97,7 +97,7 @@ export const faqs: [question: string, answer: string][] = [
   ],
   [
     'How can I acquire GreenImpactNow.com?',
-    'Contact the owner directly at abdelali.domains@gmail.com to discuss the acquisition process and transaction terms.',
+    `Contact the owner directly at ${siteIdentity.contactEmail} to discuss the acquisition process and transaction terms.`,
   ],
 ]
 

@@ -7,7 +7,7 @@ export const siteIdentity = {
   language: 'en',
   locale: 'en_US',
   lastUpdated: '2026-12-23',
-  contactEmail: 'abdelali.domains@gmail.com',
+  contactEmail: 'contact@greenimpactnow.com',
   title: 'GreenImpactNow.com | Sustainability Domain for Acquisition',
   description:
     'GreenImpactNow.com is a .com domain available for acquisition, with potential applications in sustainability, ClimateTech, GreenTech, and renewable energy.',
