@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { ArrowRight, ArrowUpRight, Check, ShieldCheck } from 'lucide-react'
 import { Breadcrumbs } from '@/components/breadcrumbs'
+import { EscrowNote } from '@/components/escrow-note'
 import { JsonLd } from '@/components/json-ld'
 import { SectionLabel } from '@/components/section-label'
 import { SiteFooter } from '@/components/site-footer'
@@ -187,7 +188,7 @@ export default function AboutPage() {
             </div>
             <div className="contact-strip">
               <span className="contact-caption">Direct acquisition contact</span>
-              <a href={`mailto:${siteIdentity.contactEmail}`}>
+              <a href={acquisitionHref}>
                 {siteIdentity.contactEmail} <ArrowUpRight size={15} />
               </a>
               <a className="button button-dark" href={acquisitionHref}>
@@ -227,6 +228,7 @@ export default function AboutPage() {
             <a className="button button-lime" href={acquisitionHref}>
               Contact the domain owner <ArrowUpRight size={17} />
             </a>
+            <EscrowNote />
             <span className="final-note">Domain name only · No price published · Direct owner inquiry</span>
           </div>
         </section>

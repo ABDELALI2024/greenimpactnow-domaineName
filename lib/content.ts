@@ -1,6 +1,15 @@
 import { siteIdentity } from '@/lib/site-identity'
 
-export const acquisitionHref = `mailto:${siteIdentity.contactEmail}?subject=${siteIdentity.name}%20Acquisition%20Inquiry`
+const inquirySubject = `Inquiry regarding ${siteIdentity.name}`
+const inquiryBody = [
+  'Hello Abdelali,',
+  '',
+  `I am interested in acquiring ${siteIdentity.name}. Please share your pricing details and the Escrow transfer process.`,
+  '',
+  'Best regards,',
+].join('\n')
+
+export const acquisitionHref = `mailto:${siteIdentity.contactEmail}?subject=${encodeURIComponent(inquirySubject)}&body=${encodeURIComponent(inquiryBody)}`
 
 export type ApplicationIcon = 'wind' | 'sparkles' | 'leaf' | 'globe' | 'shield' | 'recycle'
 

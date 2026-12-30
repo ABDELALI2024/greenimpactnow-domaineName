@@ -1,3 +1,4 @@
+import { acquisitionHref } from '@/lib/content'
 import { siteIdentity } from '@/lib/site-identity'
 
 export type ContentBlock =
@@ -362,7 +363,7 @@ export const guides: Guide[] = [
       { type: 'h2', text: 'Acquiring GreenImpactNow.com' },
       {
         type: 'p',
-        text: `GreenImpactNow.com is offered for acquisition directly by its owner. The offer concerns the domain name only; no operating business or additional assets are included. No asking price is published. To begin, email [${siteIdentity.contactEmail}](mailto:${siteIdentity.contactEmail}) with a short introduction and your intended use.`,
+        text: `GreenImpactNow.com is offered for acquisition directly by its owner. The offer concerns the domain name only; no operating business or additional assets are included. No asking price is published. To begin, email [${siteIdentity.contactEmail}](${acquisitionHref}) with a short introduction and your intended use.`,
       },
       {
         type: 'p',

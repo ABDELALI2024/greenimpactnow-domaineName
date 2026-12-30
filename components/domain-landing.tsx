@@ -1,5 +1,6 @@
 import { ArrowDown, ArrowRight, ArrowUpRight, Globe2, Leaf, Recycle, ShieldCheck, Sparkles, Wind } from 'lucide-react'
 import type { ReactNode } from 'react'
+import { EscrowNote } from '@/components/escrow-note'
 import { SectionLabel } from '@/components/section-label'
 import { SiteFooter } from '@/components/site-footer'
 import { SiteHeader } from '@/components/site-header'
@@ -243,7 +244,7 @@ export function DomainLanding() {
         </div>
         <div className="contact-strip">
           <span className="contact-caption">Direct acquisition contact</span>
-          <a href={`mailto:${siteIdentity.contactEmail}`}>
+          <a href={acquisitionHref}>
             {siteIdentity.contactEmail} <ArrowUpRight size={15} />
           </a>
           <AcquisitionLink className="button button-dark">
@@ -316,6 +317,7 @@ export function DomainLanding() {
           <AcquisitionLink className="button button-lime">
             Acquire GreenImpactNow.com <ArrowUpRight size={17} />
           </AcquisitionLink>
+          <EscrowNote />
           <span className="final-note">Domain name only · No price published · Direct owner inquiry</span>
         </div>
       </section>
