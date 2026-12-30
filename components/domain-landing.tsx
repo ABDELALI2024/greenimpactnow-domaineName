@@ -74,6 +74,7 @@ export function DomainLanding() {
               Make an acquisition inquiry <ArrowRight size={16} />
             </AcquisitionLink>
           </div>
+          <EscrowNote />
           <p className="hero-note">
             <ShieldCheck size={15} /> Domain name only. No existing business or platform included.
           </p>

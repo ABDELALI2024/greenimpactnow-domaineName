@@ -59,6 +59,9 @@ button { font: inherit; }
 .button-dark:hover { background: var(--emerald); }
 .hero-note { margin: 22px 0 0; display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,.7); font-size: 11px; }
 .hero-note svg { color: var(--lime); }
+.hero .escrow-note { margin: 18px 0 0; display: flex; align-items: center; gap: 7px; max-width: 520px; color: rgba(207,226,217,.85); font-size: 11px; line-height: 1.55; text-align: left; }
+.hero .escrow-note svg { flex: 0 0 auto; color: #95c9b0; }
+.hero .escrow-note + .hero-note { margin-top: 10px; }
 .hero-scroll { position: absolute; z-index: 1; bottom: 26px; left: 6.25%; display: flex; align-items: center; gap: 10px; font-size: 10px; color: rgba(255,255,255,.77); letter-spacing: .08em; text-transform: uppercase; }
 .hero-index { position: absolute; z-index: 1; right: 6.25%; bottom: 29px; font-size: 10px; color: rgba(255,255,255,.64); letter-spacing: .04em; }
 
@@ -197,6 +200,7 @@ h2 { margin: 0; font-weight: 500; font-size: clamp(36px, 4.8vw, 57px); line-heig
   .hero-copy { max-width: 460px; font-size: 13px; }
   .hero-actions { align-items: stretch; flex-direction: column; max-width: 330px; }
   .hero-actions .button { justify-content: space-between; }
+  .hero .escrow-note { max-width: 310px; align-items: flex-start; font-size: 10px; }
   .hero-note { max-width: 310px; align-items: flex-start; font-size: 10px; }
   .hero-note svg { flex: 0 0 auto; }
   .hero-scroll { bottom: 23px; left: 5%; font-size: 9px; }
